@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.botocenterfortaleza.com.br/sitemap.xml
