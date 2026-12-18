@@ -4,7 +4,7 @@ IMG = "https://www.botocenter.com.br/wp-content/uploads/"
 
 FOTOS = {
     "logo": IMG + "2021/11/logo-botocenter.svg",
-    "hero": IMG + "2021/10/Grupo-de-mascara-9@2x.png",
+    "hero": "__RAIZ__/assets/img/capa-modelo.webp",  # 600x600, ~19 KB (feita a partir da foto do site oficial)
     "loja": IMG + "2022/08/5.jpg",
     "sorriso": IMG + "2025/01/procendimentos-exclusivos.webp",
     "toxina": "__RAIZ__/assets/img/botox-poltrona.jpg",  # arte da Botocenter: modelo recortada sobre fundo de estúdio

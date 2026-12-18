@@ -329,7 +329,7 @@ def pagina_inicio():
     form = form_campos("f").replace("{P}", p)
     return head("Botocenter Fortaleza | Botox, preenchimento e bioestimulador — 8 unidades",
                 "Botocenter em Fortaleza e Eusébio: toxina botulínica, preenchimento e bioestimulador de colágeno. 8 unidades, avaliação gratuita e agendamento pelo WhatsApp.",
-                p, "", jsonld(org) + jsonld(faq_schema(FAQ_HOME))) + menu(p, True) + f"""
+                p, "", f'<link rel="preload" as="image" href="{FOTOS["hero"]}" fetchpriority="high">' + jsonld(org) + jsonld(faq_schema(FAQ_HOME))) + menu(p, True) + f"""
 <main id="conteudo">
 <section class="hero" aria-labelledby="titulo-hero">
   <div class="container hero-grid">
@@ -346,7 +346,7 @@ def pagina_inicio():
         <span class="pilula pilula-clara">Retorno em 15 dias</span>
       </div>
     </div>
-    <div class="hero-foto"><img src="{FOTOS['hero']}" alt="Mulher sorrindo com pele natural e cuidada" width="520" height="561" fetchpriority="high"></div>
+    <div class="hero-foto"><img class="hero-circ" src="{FOTOS['hero']}" alt="Mulher com pele natural e cuidada" width="600" height="600" fetchpriority="high" decoding="async"></div>
   </div>
 </section>
 
@@ -449,7 +449,6 @@ def pagina_inicio():
   </div>
 </section>
 </main>
-<script async src="https://www.instagram.com/embed.js"></script>
 """ + rodape(p)
 
 

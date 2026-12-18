@@ -115,6 +115,20 @@
     });
   });
 
+  // Instagram: só carrega o script quando a seção chega perto da tela (deixa o site mais rápido)
+  var insta = document.querySelector(".insta");
+  if (insta) {
+    var carregarInsta = function () {
+      if (window.__instaCarregado) return; window.__instaCarregado = true;
+      var s = document.createElement("script"); s.async = true; s.src = "https://www.instagram.com/embed.js";
+      document.body.appendChild(s);
+    };
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (ents) { if (ents.some(function (e) { return e.isIntersecting; })) { carregarInsta(); io.disconnect(); } }, { rootMargin: "600px" });
+      io.observe(insta);
+    } else { carregarInsta(); }
+  }
+
   // Botões diretos de WhatsApp (sem formulário)
   document.querySelectorAll("[data-whats]").forEach(function (el) {
     el.setAttribute("href", "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(el.getAttribute("data-whats") || "Olá! Vim pelo site e gostaria de mais informações."));
