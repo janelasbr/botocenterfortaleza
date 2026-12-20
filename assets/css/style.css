@@ -328,3 +328,11 @@ html,body{overflow-x:hidden}
 .form{max-width:100%;min-width:0}
 .modal .form{overflow-x:hidden}
 .campo input,.campo select{min-width:0}
+
+/* ===== Capa no celular: foto em cima do título, maior e sem cortes (v6) ===== */
+@media (max-width:860px){
+  .hero{padding-top:112px}
+  .hero-foto{order:-1;padding:0;margin:0 auto 6px;justify-content:center}
+  .hero-foto img.hero-circ{width:min(300px,74vw);border-width:6px}
+  .hero-texto{padding-bottom:120px;text-align:left}
+}
