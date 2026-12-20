@@ -28,7 +28,7 @@ Artes da Botocenter enviadas pelo Paulo. Foram removidos textos, legendas, círc
 
 | Uso no site | Arquivo | Arte original |
 |---|---|---|
-| Cartão e topo de Toxina botulínica | assets/img/botox-poltrona.jpg | "Pode confiar. A Botocenter está entre as Melhores Empresas de 2026 no Reclame AQUI…" — modelo recortada (sem poltrona, sem o especialista) sobre fundo de estúdio marrom |
+| Cartão e topo de Toxina botulínica | assets/img/botox-modelo-hd.jpg | Post do @botocenterfortaleza (instagram.com/p/DOEESWYDvQt), 1434×1904 — removidos o selo "6 anos" e o logo; recortada no rosto |
 | Topo das páginas de unidade | assets/img/loja-modelo.jpg | "Todo mundo faz BOTOX na Botocenter." (frente da loja) |
 
 **Instagram:** 3 posts do @botocenterfortaleza aparecem pela incorporação oficial do Instagram (o post fica no Instagram, não é copiado): toxina botulínica (DQcCx17kYfE), Ultra Prime (DTfotuMkWfA) e Skinbooster (DOqqOlxjmSg).

@@ -7,7 +7,7 @@ FOTOS = {
     "hero": "__RAIZ__/assets/img/capa-modelo.webp",  # 600x600, ~19 KB (feita a partir da foto do site oficial)
     "loja": IMG + "2022/08/5.jpg",
     "sorriso": IMG + "2025/01/procendimentos-exclusivos.webp",
-    "toxina": "__RAIZ__/assets/img/botox-poltrona.jpg",  # arte da Botocenter: modelo recortada sobre fundo de estúdio
+    "toxina": "__RAIZ__/assets/img/botox-modelo-hd.jpg",  # foto da campanha Botocenter (Instagram @botocenterfortaleza), alta resolução, sem selo e sem logo
     "preenchimento": IMG + "2024/04/mento-desktop.webp",
     "bioestimulador": IMG + "2022/08/Sem-Titulo-2_otimizada.webp",
     "loja_modelo": "__RAIZ__/assets/img/loja-modelo.jpg",  # arte da Botocenter na frente da loja, sem textos

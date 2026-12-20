@@ -27,7 +27,7 @@ def link_rota(u):
 def link_waze(u):
     return "https://waze.com/ul?q=" + quote(f"{u['rua']}, {u['bairro']}, {u['cidade']}") + "&navigate=yes"
 
-POS = {FOTOS['pexels_cachos']: 'background-position:center 30%', FOTOS['pexels_sorriso']: 'background-position:center 25%', FOTOS['toxina']: 'background-position:center 15%', FOTOS['loja_modelo']: 'background-position:center 30%', FOTOS['preenchimento']: 'background-position:8% center', FOTOS['mandibula']: 'background-position:80% center', FOTOS['perfil']: 'background-position:84% center'}
+POS = {FOTOS['pexels_cachos']: 'background-position:center 30%', FOTOS['pexels_sorriso']: 'background-position:center 25%', FOTOS['toxina']: 'background-position:center 8%', FOTOS['loja_modelo']: 'background-position:center 30%', FOTOS['preenchimento']: 'background-position:8% center', FOTOS['mandibula']: 'background-position:80% center', FOTOS['perfil']: 'background-position:84% center'}
 TA = f"{TOTAL_AVALS:,}".replace(",", ".")
 TA_RED = f"{TOTAL_AVALS // 100 * 100:,}".replace(",", ".")
 
