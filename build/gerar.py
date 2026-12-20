@@ -51,7 +51,10 @@ def head(titulo, descricao, p, canon, extra=""):
 <meta property="og:image" content="{FOTOS['loja']}">
 <meta property="og:locale" content="pt_BR">
 <meta name="theme-color" content="#42857A">
-<link rel="icon" href="{FOTOS['logo']}">
+<link rel="icon" type="image/png" sizes="32x32" href="{p}assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="{p}assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="{p}site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Botocenter">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
