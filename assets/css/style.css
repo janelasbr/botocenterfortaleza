@@ -329,10 +329,11 @@ html,body{overflow-x:hidden}
 .modal .form{overflow-x:hidden}
 .campo input,.campo select{min-width:0}
 
-/* ===== Capa no celular: foto em cima do título, maior e sem cortes (v6) ===== */
+/* ===== Capa no celular: foto embaixo do texto, maior e sem cortes (v7) ===== */
 @media (max-width:860px){
   .hero{padding-top:112px}
-  .hero-foto{order:-1;padding:0;margin:0 auto 6px;justify-content:center}
-  .hero-foto img.hero-circ{width:min(300px,74vw);border-width:6px}
-  .hero-texto{padding-bottom:120px;text-align:left}
+  .hero-texto{padding-bottom:18px;text-align:left}
+  .hero-foto{order:0;padding:0 0 140px;margin:0 auto;justify-content:center}
+  .hero-foto img.hero-circ{width:min(300px,74vw);border-width:6px;position:relative;z-index:1}
 }
+
